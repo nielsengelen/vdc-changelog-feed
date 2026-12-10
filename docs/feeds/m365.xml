@@ -6,6 +6,16 @@
     <description>Unofficial feed of the Veeam Data Cloud changelog — Veeam Data Cloud Changelog — Microsoft 365</description>
     <language>en</language>
     <item>
+      <title>[Microsoft 365] Granular Express Restore for OneDrive and SharePoint</title>
+      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/granular-express-restore-for-onedrive-and-sharepoint.html</link>
+      <guid isPermaLink="false">m365|2026-12-09|Granular Express Restore for OneDrive and SharePoint</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Enhancement</category>
+      <description>• Veeam Data Cloud for Microsoft 365 now supports granular restore from Express backups, allowing specific OneDrive and SharePoint files or folders to be recovered without restoring an entire drive or site.
+• Items can be restored to their original location or to a new folder. Granular restore is available for restore points from the last 14 days.
+• For more information, visit the User Guide for OneDrive Restore and visit the User Guide for SharePoint Restore.</description>
+    </item>
+    <item>
       <title>[Microsoft 365] Prioritized Disaster Recovery</title>
       <link>https://www.veeam.com/veeam-data-cloud/change-log/item/prioritized-disaster-recovery.html</link>
       <guid isPermaLink="false">m365|2026-11-11|Prioritized Disaster Recovery</guid>
@@ -618,17 +628,6 @@ Premium customers can enable BYOK by following the steps outlined within the BYO
       <category>Fix</category>
       <description>• Fixed an issue where restore points appeared empty when selecting the first or last day of the month.
 • Fixed an issue that prevented download links from being provided after Exchange background downloads.</description>
-    </item>
-    <item>
-      <title>[Microsoft 365] Channel Member Restore, Group Selection, Logging, and Policy Management</title>
-      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/channel-member-restore--group-selection--logging--and-policy-man.html</link>
-      <guid isPermaLink="false">m365|2025-10-27|Channel Member Restore, Group Selection, Logging, and Policy Management</guid>
-      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <category>Enhancement</category>
-      <description>• Added a new option for Teams restores that allows private team channel members and their permissions to be restored, in addition to entire channels.
-• When selecting groups for an Exchange or OneDrive Express policy, the new &quot;Search Microsoft 365 directly&quot; option allows retrieval of the latest groups based on the current production state.
-• The backup policy session and session log dialog views now provide more accurate and focused information on processing.
-• The Logs tab in the restore operation dialog now displays the duration of each restore action.</description>
     </item>
   </channel>
 </rss>

@@ -3,6 +3,18 @@
   "label": "Microsoft 365",
   "entries": [
     {
+      "date": "2026-12-09",
+      "title": "Granular Express Restore for OneDrive and SharePoint",
+      "category": "Enhancement",
+      "tags": [
+        "Restore"
+      ],
+      "description": "• Veeam Data Cloud for Microsoft 365 now supports granular restore from Express backups, allowing specific OneDrive and SharePoint files or folders to be recovered without restoring an entire drive or site.\n• Items can be restored to their original location or to a new folder. Granular restore is available for restore points from the last 14 days.\n• For more information, visit the User Guide for OneDrive Restore and visit the User Guide for SharePoint Restore.",
+      "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/granular-express-restore-for-onedrive-and-sharepoint.html",
+      "workload": "m365",
+      "workloadLabel": "Microsoft 365"
+    },
+    {
       "date": "2026-11-11",
       "title": "Prioritized Disaster Recovery",
       "category": "New Feature",
@@ -655,20 +667,6 @@
       ],
       "description": "• Fixed an issue where restore points appeared empty when selecting the first or last day of the month.\n• Fixed an issue that prevented download links from being provided after Exchange background downloads.",
       "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/resolved-issues-with-restore-point-display-and-exchange-download.html",
-      "workload": "m365",
-      "workloadLabel": "Microsoft 365"
-    },
-    {
-      "date": "2025-10-27",
-      "title": "Channel Member Restore, Group Selection, Logging, and Policy Management",
-      "category": "Enhancement",
-      "tags": [
-        "Backup",
-        "Management∕Administration",
-        "Restore"
-      ],
-      "description": "• Added a new option for Teams restores that allows private team channel members and their permissions to be restored, in addition to entire channels.\n• When selecting groups for an Exchange or OneDrive Express policy, the new \"Search Microsoft 365 directly\" option allows retrieval of the latest groups based on the current production state.\n• The backup policy session and session log dialog views now provide more accurate and focused information on processing.\n• The Logs tab in the restore operation dialog now displays the duration of each restore action.",
-      "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/channel-member-restore--group-selection--logging--and-policy-man.html",
       "workload": "m365",
       "workloadLabel": "Microsoft 365"
     }
