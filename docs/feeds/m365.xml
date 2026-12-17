@@ -29,6 +29,16 @@ Getting Started
 Prioritized disaster recovery is available with Veeam Data Cloud for Microsoft 365 Premium. For more information, visit the User Guide.</description>
     </item>
     <item>
+      <title>[Microsoft 365] Expanded Microsoft 365 Reporting Options</title>
+      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/expanded-microsoft-365-reporting-options.html</link>
+      <guid isPermaLink="false">m365|2026-11-01|Expanded Microsoft 365 Reporting Options</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Enhancement</category>
+      <description>• • Veeam Data Cloud for Microsoft 365 now offers a broader range of reports covering protection status, backup and restore activity, and user protection.
+• Reports can include Flex and Express backups, be previewed before generation, and be downloaded in PDF or CSV format.
+• For more information, visit the User Guide.</description>
+    </item>
+    <item>
       <title>[Microsoft 365] Multiple Microsoft 365 Express and Licensing Improvements</title>
       <link>https://www.veeam.com/veeam-data-cloud/change-log/item/multiple-microsoft-365-express-and-licensing-improvements.html</link>
       <guid isPermaLink="false">m365|2026-10-27|Multiple Microsoft 365 Express and Licensing Improvements</guid>
@@ -619,15 +629,6 @@ Premium customers can enable BYOK by following the steps outlined within the BYO
       <category>Fix</category>
       <description>• Fixed an issue where updating an Express protection policy with more than 30 SharePoint sites failed to add sites exceeding the 30-site limit.
 • Resolved an issue that caused Outlook backup browsing to fail with the &quot;Unexpected error occurred&quot; message.</description>
-    </item>
-    <item>
-      <title>[Microsoft 365] Resolved Issues with Restore Point Display and Exchange Download Links</title>
-      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/resolved-issues-with-restore-point-display-and-exchange-download.html</link>
-      <guid isPermaLink="false">m365|2025-11-04|Resolved Issues with Restore Point Display and Exchange Download Links</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Fix</category>
-      <description>• Fixed an issue where restore points appeared empty when selecting the first or last day of the month.
-• Fixed an issue that prevented download links from being provided after Exchange background downloads.</description>
     </item>
   </channel>
 </rss>

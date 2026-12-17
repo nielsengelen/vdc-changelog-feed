@@ -28,6 +28,18 @@
       "workloadLabel": "Microsoft 365"
     },
     {
+      "date": "2026-11-01",
+      "title": "Expanded Microsoft 365 Reporting Options",
+      "category": "Enhancement",
+      "tags": [
+        "Monitoring∕Reporting"
+      ],
+      "description": "• • Veeam Data Cloud for Microsoft 365 now offers a broader range of reports covering protection status, backup and restore activity, and user protection.\n• Reports can include Flex and Express backups, be previewed before generation, and be downloaded in PDF or CSV format.\n• For more information, visit the User Guide.",
+      "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/expanded-microsoft-365-reporting-options.html",
+      "workload": "m365",
+      "workloadLabel": "Microsoft 365"
+    },
+    {
       "date": "2026-10-27",
       "title": "Multiple Microsoft 365 Express and Licensing Improvements",
       "category": "Enhancement",
@@ -655,18 +667,6 @@
       ],
       "description": "• Fixed an issue where updating an Express protection policy with more than 30 SharePoint sites failed to add sites exceeding the 30-site limit.\n• Resolved an issue that caused Outlook backup browsing to fail with the \"Unexpected error occurred\" message.",
       "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/resolved-sharepoint-site-limit-and-outlook-backup-browsing-issue.html",
-      "workload": "m365",
-      "workloadLabel": "Microsoft 365"
-    },
-    {
-      "date": "2025-11-04",
-      "title": "Resolved Issues with Restore Point Display and Exchange Download Links",
-      "category": "Fix",
-      "tags": [
-        "Restore"
-      ],
-      "description": "• Fixed an issue where restore points appeared empty when selecting the first or last day of the month.\n• Fixed an issue that prevented download links from being provided after Exchange background downloads.",
-      "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/resolved-issues-with-restore-point-display-and-exchange-download.html",
       "workload": "m365",
       "workloadLabel": "Microsoft 365"
     }

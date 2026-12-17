@@ -86,6 +86,16 @@ Getting Started
 Look for the PIM preview tag when working with groups and review the displayed warning before restoring a PIM-enabled group. For more information, visit the User Guide.</description>
     </item>
     <item>
+      <title>[Microsoft 365] Expanded Microsoft 365 Reporting Options</title>
+      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/expanded-microsoft-365-reporting-options.html</link>
+      <guid isPermaLink="false">m365|2026-11-01|Expanded Microsoft 365 Reporting Options</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Enhancement</category>
+      <description>• • Veeam Data Cloud for Microsoft 365 now offers a broader range of reports covering protection status, backup and restore activity, and user protection.
+• Reports can include Flex and Express backups, be previewed before generation, and be downloaded in PDF or CSV format.
+• For more information, visit the User Guide.</description>
+    </item>
+    <item>
       <title>[Salesforce] Backup Copy Policy</title>
       <link>https://www.veeam.com/veeam-data-cloud/change-log/item/backup-copy-policy.html</link>
       <guid isPermaLink="false">salesforce|2026-10-29|Backup Copy Policy</guid>
@@ -1074,15 +1084,6 @@ For more information, visit the User Guide.</description>
       <pubDate>Thu, 12 Feb 2026 00:00:00 +0000</pubDate>
       <category>Fix</category>
       <description>• Resolved an issue where the region column in the tenant listing would cut off the region list if too many regions were present. Veeam Data Cloud now displays an ellipsis, and selecting it reveals the full list of regions.</description>
-    </item>
-    <item>
-      <title>[Microsoft Entra ID] Restore Batch Limit and Onboarding Dialog Improvements</title>
-      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/restore-batch-limit-and-onboarding-dialog-improvements.html</link>
-      <guid isPermaLink="false">entra|2026-02-11|Restore Batch Limit and Onboarding Dialog Improvements</guid>
-      <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
-      <category>Fix</category>
-      <description>• The Restore operation now enforces a limit of 1,000 objects per batch. The UI provides a warning and blocks selection when attempting to restore more than 1,000 items at once.
-• The permission requirements dialog for additional objects during tenant onboarding is now accessible via an info icon, replacing the previous checkbox method and allowing users to view requirements at any time.</description>
     </item>
   </channel>
 </rss>
