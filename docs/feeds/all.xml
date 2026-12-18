@@ -6,6 +6,19 @@
     <description>Unofficial feed of the Veeam Data Cloud changelog — Veeam Data Cloud Changelog — All Workloads</description>
     <language>en</language>
     <item>
+      <title>[Microsoft 365] Teams Chats Protection</title>
+      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/teams-chats-protection-.html</link>
+      <guid isPermaLink="false">m365|2026-12-18|Teams Chats Protection</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New Feature</category>
+      <description>What's New
+Backup for Microsoft Teams chats is now in Veeam Data Cloud for Microsoft 365. Purpose-built protection covers 1:1, group, and meeting chats. Chats are protected at the user level through Flex Backup Policies, as an org-wide default or for selected users, and an All Objects by Service option protects all Teams chats across the organization. Protected chats can be searched by keyword and exported to HTML for legal, HR, or compliance requests.
+Why This Matters
+So much of the modern workday now happens in Teams chats: the projects, decisions, and approvals, and the context behind them. Microsoft secures the platform, but protecting that data is the customer's responsibility, and native retention is not designed for backup, long-term retention, or recovery from accidental deletion and security threats. By extending purpose-built backup to Teams chats, Veeam Data Cloud for Microsoft 365 helps organizations keep conversations running and support their availability and compliance needs, with data resilience across Microsoft 365.
+Getting Started
+This update is being incrementally rolled out. Once the feature is available in your tenant, turn it on under Settings &gt; Microsoft 365 &gt; Teams Backups. From there, configure your Flex Backup Policies and enable Teams chats in an org-wide policy or for selected users; a per-user view shows exactly who is protected.</description>
+    </item>
+    <item>
       <title>[Microsoft 365] Granular Express Restore for OneDrive and SharePoint</title>
       <link>https://www.veeam.com/veeam-data-cloud/change-log/item/granular-express-restore-for-onedrive-and-sharepoint.html</link>
       <guid isPermaLink="false">m365|2026-12-09|Granular Express Restore for OneDrive and SharePoint</guid>
@@ -1076,14 +1089,6 @@ For more information, visit the User Guide.</description>
       <category>Enhancement</category>
       <description>• Added a per Vault egress usage widget and graph to the storage account details, providing granular insight into egress consumption by individual Vault.
 • Added an aggregated egress usage widget and graph to the dashboard for a unified view of total egress activity.</description>
-    </item>
-    <item>
-      <title>[Vault] Region List Display Improved</title>
-      <link>https://www.veeam.com/veeam-data-cloud/change-log/item/region-list-display-improved.html</link>
-      <guid isPermaLink="false">vault|2026-02-12|Region List Display Improved</guid>
-      <pubDate>Thu, 12 Feb 2026 00:00:00 +0000</pubDate>
-      <category>Fix</category>
-      <description>• Resolved an issue where the region column in the tenant listing would cut off the region list if too many regions were present. Veeam Data Cloud now displays an ellipsis, and selecting it reveals the full list of regions.</description>
     </item>
   </channel>
 </rss>

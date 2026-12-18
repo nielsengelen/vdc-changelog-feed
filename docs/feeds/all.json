@@ -74,6 +74,18 @@
       "label": "Microsoft 365",
       "entries": [
         {
+          "date": "2026-12-18",
+          "title": "Teams Chats Protection",
+          "category": "New Feature",
+          "tags": [
+            "Backup"
+          ],
+          "description": "What's New\nBackup for Microsoft Teams chats is now in Veeam Data Cloud for Microsoft 365. Purpose-built protection covers 1:1, group, and meeting chats. Chats are protected at the user level through Flex Backup Policies, as an org-wide default or for selected users, and an All Objects by Service option protects all Teams chats across the organization. Protected chats can be searched by keyword and exported to HTML for legal, HR, or compliance requests.\nWhy This Matters\nSo much of the modern workday now happens in Teams chats: the projects, decisions, and approvals, and the context behind them. Microsoft secures the platform, but protecting that data is the customer's responsibility, and native retention is not designed for backup, long-term retention, or recovery from accidental deletion and security threats. By extending purpose-built backup to Teams chats, Veeam Data Cloud for Microsoft 365 helps organizations keep conversations running and support their availability and compliance needs, with data resilience across Microsoft 365.\nGetting Started\nThis update is being incrementally rolled out. Once the feature is available in your tenant, turn it on under Settings > Microsoft 365 > Teams Backups. From there, configure your Flex Backup Policies and enable Teams chats in an org-wide policy or for selected users; a per-user view shows exactly who is protected.",
+          "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/teams-chats-protection-.html",
+          "workload": "m365",
+          "workloadLabel": "Microsoft 365"
+        },
+        {
           "date": "2026-12-09",
           "title": "Granular Express Restore for OneDrive and SharePoint",
           "category": "Enhancement",
@@ -725,19 +737,6 @@
           ],
           "description": "• Fixed the issue where selecting “Use the latest available restore point” could trigger restores from an older state.\n• Fixed the issue causing a 500 error when retrieving backup policy data for a tenant.\n• Fixed timeout issues when browsing SharePoint backup data.\n• Optimized Advanced Search and on-demand report generation for large data sets, reducing wait times for results and reports.\n• Improved file upload validation in backup policy: existing users in the file are now skipped with a warning, while valid new users are added.\n• Admin email validation on onboarding a tenant via manual connection is now case-insensitive, preventing errors during onboarding.",
           "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/reliability--performance-and-validation-fixes-across-backup-and-.html",
-          "workload": "m365",
-          "workloadLabel": "Microsoft 365"
-        },
-        {
-          "date": "2025-11-10",
-          "title": "Resolved SharePoint Site Limit and Outlook Backup Browsing Issues",
-          "category": "Fix",
-          "tags": [
-            "Backup",
-            "Restore"
-          ],
-          "description": "• Fixed an issue where updating an Express protection policy with more than 30 SharePoint sites failed to add sites exceeding the 30-site limit.\n• Resolved an issue that caused Outlook backup browsing to fail with the \"Unexpected error occurred\" message.",
-          "pageUrl": "https://www.veeam.com/veeam-data-cloud/change-log/item/resolved-sharepoint-site-limit-and-outlook-backup-browsing-issue.html",
           "workload": "m365",
           "workloadLabel": "Microsoft 365"
         }
